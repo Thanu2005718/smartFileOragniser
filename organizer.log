@@ -1,0 +1,254 @@
+2026-04-05 14:49:05 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:49:07 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:51:37 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:51:37 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:53:39 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:53:39 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: (1) WhatsApp.html → Code/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: 23.md → Miscellaneous/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: @MoviezAddaKan - - Sapta Sagaradaache Ello - Side B (2023) [.mkv → Videos/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: apache-tomcat-9.0.111-windows-x64 (3).zip → Archives/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: apache-tomcat-9.0.111-windows-x64.zip → Archives/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: ChromeSetup (1).exe → Executables/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: ChromeSetup (2).exe → Executables/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: ChromeSetup (3).exe → Executables/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: ChromeSetup.exe → Executables/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: desktop.ini → Miscellaneous/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: eclipse-inst-jre-win64.exe → Executables/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: Final Major Project 6th sem (1).pptx → Documents/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: Final Major Project 6th sem.pptx → Documents/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: Hire me (1).pptx → Documents/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: hire me ppt (1).pptx → Documents/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: hire me ppt.pptx → Documents/
+2026-04-05 14:53:58 | INFO     | core.organizer:76 | Moved: Hire me.pptx → Documents/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: ideaIU-2025.2.4.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: image1.zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: jcalendar.jar.jar → Miscellaneous/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: jdk-23_windows-x64_bin.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: LATEX81.zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: learn-python-in-kannada-main.zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: LockDownBrowserOEMSetup.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: Mini Project Review- 1 Presentation Template 2025-26[1] [Autosaved].pptx → Documents/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: Mini Project Review- 1 Presentation Template 2025-26[1] [Autosaved].zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: mysql-connector-java-8.0.28.jar → Miscellaneous/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: mysql-installer-community-8.0.44.0.msi → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: PBIDesktopSetup_x64.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: php-8.5.0-nts-Win32-vs17-x64.zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: python-3.12.3-amd64.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: python-3.13.0a6-amd64 (1).exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: python-3.13.0a6-amd64.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: Review 3.pptx → Documents/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: sample_-_superstore.xls → Documents/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: Solid_Edge_Web_Installer_2024.exe → Executables/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: st-stm32cubeide_1.19.0_25607_20250703_0907_x86_64.exe.zip → Archives/
+2026-04-05 14:53:59 | INFO     | core.organizer:76 | Moved: TableauDesktop-64bit-2025-3-0.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: TableauDesktop-64bit-2025-3-1.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: TableauPublicDesktop-64bit-2024-2-2.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: Thanushree PS23.zip → Archives/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: vgsales.csv → Miscellaneous/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: VSCodeUserSetup-x64-1.95.3.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: WhatsApp Installer (1).exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: WhatsApp Installer (2).exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: WhatsApp Installer.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: xampp-windows-x64-8.2.12-0-VS16-installer (1).exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: xampp-windows-x64-8.2.12-0-VS16-installer (2).exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: xampp-windows-x64-8.2.12-0-VS16-installer.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: Zoom_cm_fo42anktZ9vvrZo4_m4qTpoyCN4i7UJT2DBDlI9k4vXYU1vWAUt1s@BDvyyqg84U4qGJ1W_k482e6c7bcdcfbeb8_.exe → Executables/
+2026-04-05 14:54:00 | INFO     | core.organizer:76 | Moved: ~$Hire me (2).pptx → Documents/
+2026-04-05 14:55:02 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\Downloads
+2026-04-05 14:59:14 | SUCCESS  | core.watcher:44 | 👀 Watching folder: C:/Users/chait/Downloads
+2026-04-05 14:59:24 | INFO     | core.watcher:52 | Watcher stopped!
+2026-04-05 14:59:48 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\Downloads
+2026-04-05 15:01:40 | INFO     | core.duplicate_handler:44 | Found 32 duplicate groups!
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: 10th.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: 12.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: adaar.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CA  AND IN.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CAPSTONE PROJECT (1).docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CAPSTONE PROJECT (12).docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CAPSTONE PROJECT.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CH.docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: chai12345.docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: chai123_merged (1) (1).docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: chaitra capstone.docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CHAITRA P S 22cmbad019.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CHAITRA P S CIP.docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: Chaitra P S CMR university  Resume_20240912_200326_0000.pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: chaitra p s cmr university __(city campus).docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CHAITRA P S REPORT......docx → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CHAITRA P S REPORT......pdf → Documents/
+2026-04-05 15:02:38 | INFO     | core.organizer:76 | Moved: CHAITRA P S REPORT...docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CHAITRA P S REPORT...pdf → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CHAITRA P S REPORT.docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CHAITRA P S.pptx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CHAITRA P S_CMR UNIVERSITY (city campus).docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: chaitra_p_s_cmr_university(city_campus).docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CI.pdf → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: cip.jpg → Images/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: CMRU MBA Project Report - FORMAT.docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: delisha_lilly_pinto_sip[1].docx → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: delisha_lilly_pinto_sip[1].pdf → Documents/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: desktop.ini → Miscellaneous/
+2026-04-05 15:02:39 | INFO     | core.organizer:76 | Moved: Eclipse IDE for Java Developers - 2024-09.lnk → Miscellaneous/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: FUTURE OF WORK AND RETIREMENT (EARLY RETIREMENT).docx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: FUTURE OF WORK AND RETIREMENT (EARLY RETIREMENT).pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: income.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: INFOSYS certificate mythri.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: INFOSYS certificate.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: major project-1.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: marks cards.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: Microsoft Edge.lnk → Miscellaneous/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: pdo.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: PPP.jpg → Images/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: prarthana c pptx.pptx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: PRIYANKA-_I_J_INTERNSHIP_REPORT-2.docx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: PRIYANKA-_I_J_INTERNSHIP_REPORT-3.docx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: PRIYANKA.pptx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: puc.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: Puneeth report.docx → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: puneeth...kumar.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: puneeth.pdf → Documents/
+2026-04-05 15:02:40 | INFO     | core.organizer:76 | Moved: Quantitative research.pptx → Documents/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: Research paper ( chaitra p s & chaitra k).pdf → Documents/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: Research paper.pdf → Documents/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: Research report (abstract).pdf → Documents/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: sslc.pdf → Documents/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: Visual Studio Code.lnk → Miscellaneous/
+2026-04-05 15:02:41 | INFO     | core.organizer:76 | Moved: WORK AND RETIREMENT.docx → Documents/
+2026-04-05 15:14:48 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-05 15:14:48 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 19:09:44 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 19:09:44 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: Calci.class → Miscellaneous/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: Calci.java → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: Conn.java → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: DigitalClockGUI.java → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: GamePanel$MyKeyAdapter.class → Miscellaneous/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: GamePanel.class → Miscellaneous/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: GamePanel.java → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: GuessingGame.java → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: Hello.py → Code/
+2026-04-06 19:10:13 | INFO     | core.organizer:76 | Moved: HelloWorld.class → Miscellaneous/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: HelloWorld.java → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: HW.py → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: Intrenship.jpg → Images/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: Jpanel.java → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: Login.java → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: Main.java → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: NS.py → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: SignupOne.java → Code/
+2026-04-06 19:10:14 | INFO     | core.organizer:76 | Moved: Simple.class → Miscellaneous/
+2026-04-06 19:10:15 | INFO     | core.organizer:76 | Moved: SimpleCalculator.java → Code/
+2026-04-06 19:10:15 | INFO     | core.organizer:76 | Moved: SnakeProject.java → Code/
+2026-04-06 19:10:15 | INFO     | core.organizer:76 | Moved: Tanushree.code-workspace → Miscellaneous/
+2026-04-06 19:10:15 | INFO     | core.organizer:76 | Moved: TempConverterApp.java → Code/
+2026-04-06 19:10:19 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Desktop\Tanushree
+2026-04-06 19:10:21 | INFO     | core.duplicate_handler:44 | Found 1 duplicate groups!
+2026-04-06 19:10:37 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Desktop\Tanushree
+2026-04-06 19:10:37 | INFO     | core.duplicate_handler:44 | Found 1 duplicate groups!
+2026-04-06 19:10:37 | INFO     | core.duplicate_handler:64 | Keeping: HW.py
+2026-04-06 19:10:37 | INFO     | core.duplicate_handler:70 | Removed duplicate: Hello.py
+2026-04-06 19:10:37 | SUCCESS  | core.duplicate_handler:74 | Removed 1 duplicate files!
+2026-04-06 19:10:53 | WARNING  | core.undo_manager:36 | Nothing to undo!
+2026-04-06 22:56:51 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 22:56:52 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 22:58:34 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Desktop\Tanushree
+2026-04-06 22:58:35 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-06 22:59:23 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 22:59:24 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 23:00:00 | INFO     | core.organizer:76 | Moved: Preferences.tps → Miscellaneous/
+2026-04-06 23:00:12 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Documents\My Tableau Repository
+2026-04-06 23:00:14 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-06 23:04:27 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-06 23:04:28 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-07 18:19:34 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-07 18:19:35 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-07 18:20:09 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Pictures\Camera Roll
+2026-04-07 18:20:09 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: desktop.ini → Miscellaneous/
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: WIN_20241106_13_03_22_Pro.jpg → Images/
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: WIN_20241106_13_03_28_Pro.jpg → Images/
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: WIN_20241122_15_43_38_Pro.jpg → Images/
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: WIN_20241122_15_43_43_Pro.jpg → Images/
+2026-04-07 18:20:25 | INFO     | core.organizer:76 | Moved: WIN_20241122_15_44_13_Pro.jpg → Images/
+2026-04-07 18:20:26 | INFO     | core.organizer:76 | Moved: WIN_20241122_15_44_28_Pro.jpg → Images/
+2026-04-07 18:20:30 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Pictures\Camera Roll
+2026-04-07 18:20:30 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-07 18:20:37 | WARNING  | core.undo_manager:36 | Nothing to undo!
+2026-04-08 19:51:41 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 19:51:42 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-04-08 19:51:42 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 19:57:06 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 19:57:06 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-04-08 19:57:06 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 22:13:12 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 22:13:13 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-04-08 22:13:13 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-08 22:14:30 | WARNING  | core.undo_manager:36 | Nothing to undo!
+2026-04-08 22:14:34 | SUCCESS  | core.watcher:44 | 👀 Watching folder: C:/Users/chait/OneDrive/Pictures/Saved Pictures
+2026-04-08 22:14:38 | INFO     | core.watcher:52 | Watcher stopped!
+2026-04-08 22:14:58 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\OneDrive\Pictures\Saved Pictures
+2026-04-08 22:14:58 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-08 22:15:35 | INFO     | core.organizer:76 | Moved: desktop.ini → Miscellaneous/
+2026-04-08 22:15:43 | WARNING  | core.undo_manager:36 | Nothing to undo!
+2026-04-13 21:16:43 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-13 21:16:45 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-04-13 21:16:45 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-13 21:17:21 | INFO     | core.organizer:76 | Moved: (1) WhatsApp.html → Code/
+2026-04-13 21:17:25 | SUCCESS  | core.watcher:44 | 👀 Watching folder: C:/Users/chait/Downloads/Code
+2026-04-13 21:17:28 | INFO     | core.watcher:52 | Watcher stopped!
+2026-04-13 21:17:30 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\Downloads\Code
+2026-04-13 21:17:30 | INFO     | core.duplicate_handler:44 | Found 0 duplicate groups!
+2026-04-13 21:17:34 | WARNING  | core.undo_manager:36 | Nothing to undo!
+2026-04-13 21:17:52 | ERROR    | utils.email_reports:141 | Error sending email: [Errno 11001] getaddrinfo failed
+2026-04-13 21:19:07 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-04-13 21:19:08 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-04-13 21:19:08 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-05-01 13:02:09 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-05-01 13:02:10 | SUCCESS  | utils.scheduler:13 | Scheduler started!
+2026-05-01 13:02:10 | INFO     | utils.logger:36 | Logger initialized successfully!
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: 1cdc251fd3b5cd908acb7d8b690a9f37.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: 77_11zon.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: ai-generated-cute-ram-sita-images.jpeg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: download.jpeg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: imresizer-1727448572428.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: imresizer-1727448806468.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: infosys.png → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: jai.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: logo 4.png → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: nandni.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: pppp.jpeg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: Shyla.jpg → Images/
+2026-05-01 13:02:58 | INFO     | core.organizer:76 | Moved: siyaram-cute-cartoon-wallpapers.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: Today.jpg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-03-26 at 3.07.51 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-05-15 at 5.38.03 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-05-15 at 7.59.08 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-11-04 at 7.13.14 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-11-04 at 7.13.37 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-12-17 at 7.47.31 PM (1).jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-12-17 at 7.47.31 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-12-17 at 7.47.32 PM (1).jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-12-17 at 7.47.32 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2024-12-17 at 7.47.35 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2025-09-27 at 21.11.56_0e3717e4.jpg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2025-09-27 at 21.11.56_7f0a2648.jpg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2025-11-04 at 10.08.02 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2025-11-04 at 10.08.45 PM.jpeg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2025-11-04 at 10.08.45 PM.jpg → Images/
+2026-05-01 13:02:59 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2026-02-08 at 9.41.29 PM (1).jpeg → Images/
+2026-05-01 13:03:00 | INFO     | core.organizer:76 | Moved: WhatsApp Image 2026-02-08 at 9.41.29 PM.jpeg → Images/
+2026-05-01 13:03:00 | INFO     | core.organizer:76 | Moved: WhatsApp_Image_2021_08_16_at_15_44_031F7B5G.jpeg → Images/
+2026-05-01 13:03:00 | INFO     | core.organizer:76 | Moved: WhatsApp_Image_2021_08_16_at_15_44_03_1_EJRMNP.jpeg → Images/
+2026-05-01 13:03:00 | INFO     | core.organizer:76 | Moved: WhatsApp_Image_2021_08_16_at_15_46_58XVPGQT.jpeg → Images/
+2026-05-01 13:03:04 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\Downloads\Images
+2026-05-01 13:03:05 | INFO     | core.duplicate_handler:44 | Found 2 duplicate groups!
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:30 | Scanning for duplicates in: C:\Users\chait\Downloads\Images
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:44 | Found 2 duplicate groups!
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:64 | Keeping: Shyla.jpg
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:70 | Removed duplicate: WhatsApp Image 2025-09-27 at 21.11.56_0e3717e4.jpg
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:70 | Removed duplicate: WhatsApp Image 2025-09-27 at 21.11.56_7f0a2648.jpg
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:64 | Keeping: WhatsApp Image 2026-02-08 at 9.41.29 PM (1).jpeg
+2026-05-01 13:03:11 | INFO     | core.duplicate_handler:70 | Removed duplicate: WhatsApp Image 2026-02-08 at 9.41.29 PM.jpeg
+2026-05-01 13:03:11 | SUCCESS  | core.duplicate_handler:74 | Removed 3 duplicate files!
+2026-05-01 13:03:19 | WARNING  | core.undo_manager:36 | Nothing to undo!
